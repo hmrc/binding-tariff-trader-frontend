@@ -4,7 +4,7 @@ object AppDependencies {
 
   private val hmrcMongoPlayVersion = "2.15.0"
   private val bootstrapPlayVersion = "10.10.0"
-  private lazy val logbackVersion       = "1.6.8"
+  private lazy val logbackVersion  = "1.6.8"
 
   private lazy val compile: Seq[ModuleID] = Seq(
     "commons-validator"      % "commons-validator"          % "1.11.0",
@@ -15,7 +15,7 @@ object AppDependencies {
     "org.typelevel"         %% "cats-core"                  % "2.13.0",
     "commons-io"             % "commons-io"                 % "2.22.0",
     "org.apache.xmlgraphics" % "fop"                        % "2.12",
-    "net.sf.saxon"           % "Saxon-HE"                   % "13.1"
+    "net.sf.saxon"           % "Saxon-HE"                   % "12.9"
   )
 
   private lazy val test: Seq[ModuleID] = Seq(
